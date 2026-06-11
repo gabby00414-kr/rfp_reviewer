@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python main.py)",
+      "Bash(python3 main.py)",
+      "Bash(python3 -c \"import fastapi, pptx, openai, pdfplumber; print\\('all imports OK'\\)\")"
+    ]
+  }
+}
